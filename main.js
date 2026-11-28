@@ -1,41 +1,50 @@
-const btnNatureza = document.getElementById('btn-natureza');
-const btnMatematica = document.getElementById('btn-matematica');
-const btnHumanas = document.getElementById('btn-humanas');
-const btnLinguagens = document.getElementById('btn-linguagens');
-const btnTecnico = document.getElementById('btn-tecnico');
-const btnModelagem = document.getElementById('btn-modelagem');
-const btnIot = document.getElementById('btn-iot');
-const btnBanco = document.getElementById('btn-banco');
-const btnApps = document.getElementById('btn-ProgramacaodeAplicativos');
-const btnAds = document.getElementById('btn-DesenvolvimentodeSistemas');
-const logo = document.getElementById('logo');
+// Cabeçalho: fundo ao rolar a página
+const header = document.querySelector('.site-header');
+const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 24);
+onScroll();
+window.addEventListener('scroll', onScroll, { passive: true });
 
-addEventListener('click', (event) => {
-    if (event.target === btnNatureza) {
-        window.location.href = 'natureza.html';
-    } else if (event.target === btnMatematica) {
-        window.location.href = 'matematica.html';
-    } else if (event.target === btnHumanas) {
-        window.location.href = 'humanas.html';
-    } else if (event.target === btnLinguagens) {
-        window.location.href = 'linguagens.html';
-    } else if (event.target === btnTecnico) {
-        window.location.href = 'tecnico.html';
-    } else if (event.target === btnModelagem) {
-        window.location.href = 'modelagem.html';
-    } else if (event.target === btnIot) {
-        window.location.href = 'iot.html';
-    } else if (event.target === btnBanco) {
-        window.location.href = 'banco.html';
-    } else if (event.target === btnAds) {
-        window.location.href = 'ads.html';
-    } else if (event.target === btnApps) {
-        window.location.href = 'apps.html';
-    }
-});  
+// Menu mobile
+const toggle = document.querySelector('.nav-toggle');
+toggle.addEventListener('click', () => {
+    const open = header.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open);
+    toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+});
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        header.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+    });
+});
 
-addEventListener('click', (event) => {
-    if (event.target === logo) {
-        window.location.href = 'index.html';
+// Animação de entrada dos elementos ao rolar
+const revealItems = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealItems.forEach(el => observer.observe(el));
+} else {
+    revealItems.forEach(el => el.classList.add('is-visible'));
+}
+
+// Atividades ainda sem link: mostra o botão como indisponível
+document.querySelectorAll('a.btn-link').forEach(link => {
+    if (!link.getAttribute('href')) {
+        link.classList.add('is-unavailable');
+        link.setAttribute('aria-disabled', 'true');
+        link.setAttribute('title', 'Link ainda não disponível');
+        link.removeAttribute('target');
+        link.addEventListener('click', e => e.preventDefault());
     }
 });
+
+// Ano no rodapé
+const year = document.querySelector('[data-year]');
+if (year) year.textContent = new Date().getFullYear();

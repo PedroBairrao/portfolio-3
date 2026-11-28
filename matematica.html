@@ -3,82 +3,125 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifólio</title>
-    <link rel="stylesheet" href="index.css">
-    <script src="main.js" defer></script>
+    <title>Matemática · Portfólio Pedro Bairrão</title>
+    <meta name="description" content="Portfólio de Pedro Bairrão — Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio.">
+    <link rel="icon" href="logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Macondo+Swash+Caps&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="main.js" defer></script>
 </head>
 <body>
-    <header>
-        <div class="nav">
-        <ul class="paginas">
-            <img src="logo.png" alt="logo" id="logo">
-            <li><a href="#inicio">ínicio</a></li>
-            <li><a href="#sobreMim">Sobre Mim</a></li>
-            <li><a href="#materias">Matérias</a></li>
-        </ul>
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <a href="index.html#inicio" class="brand">
+                <img src="logo.png" alt="logo">
+                <span>Pedro Bairrão</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+                <span></span><span></span>
+            </button>
+            <ul class="nav-links" id="menu">
+                <li><a href="index.html#inicio">Início</a></li>
+                <li><a href="index.html#sobreMim">Sobre Mim</a></li>
+                <li><a href="index.html#materias">Matérias</a></li>
+            </ul>
         </div>
     </header>
-    <section id="inicio">
-    <div class="banner">
-        <h1 class="titulo">Matemática</h1>
-    </div>
-    </section>
-    <section class="primeiroTri">
-        <h1>1º Trimestre</h1>
-        <div class="atividades">
-            <div class="atividade">
-                <div class="imgAtividade">
-                    <img src="banca.png" alt="Atividade 1">
-                </div>
-                <div class="descricao">
-                    <h2>Atividade Quebrando a Banca</h2>
-                    <p>Lista de Perguntas sobre o filme "Quebrando a Banca"
-                        <br>
-                        <br>
-                        Habilidades: H31 e H32
-                    </p>
-                    <a href="https://docs.google.com/document/d/1RNE2anvroHwUUt86jjc1l7rwE9uD1L3yKwIABPoPhG8/edit?usp=sharing" target="_blank" class="btn-link">Ver Atividade</a>
-                    </div>
-            </div>
-            <div class="atividade">
-                <div class="imgAtividade">
-                    <img src="jogo.png" alt="Atividade 1">
-                </div>
-                <div class="descricao">
-                    <h2>Jogo Quebrando a Banca</h2>
-                    <p>Jogo inspirado no filme "Quebrando a Banca"
-                        <br>
-                        <br>
-                        Habilidades: H30 e H31      
-                    </p>
-                    <a href="https://canva.link/066b21qtx9gsyyg" target="_blank" class="btn-link">Ver Atividade</a>
-                </div>
-            </div>
+
+    <section class="page-hero" id="inicio">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="container">
+            <ol class="breadcrumb">
+                <li><a href="index.html">Início</a></li>
+                <li><span aria-current="page">Matemática</span></li>
+            </ol>
+            <p class="eyebrow">Matéria</p>
+            <h1 class="page-title">Matemática</h1>
+            <nav class="tri-nav" aria-label="Trimestres">
+                <a href="#tri-1">1º Trimestre <span class="count">2</span></a>
+                <a href="#tri-2">2º Trimestre <span class="count">1</span></a>
+                <a href="#tri-3">3º Trimestre <span class="count">1</span></a>
+            </nav>
         </div>
     </section>
-    <section class="segundoTri">
-        <h1>2º Trimestre</h1>
-        <div class="atividade">
-                <div class="imgAtividade">
-                    <img src="estatistica.png" alt="Atividade 1">
+
+    <main class="container">
+            <section class="tri" id="tri-1">
+                <header class="tri__head reveal">
+                    <span class="tri__num">01</span>
+                    <h2>1º Trimestre</h2>
+                    <span class="tri__count">2 atividades</span>
+                </header>
+                <div class="activities">
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="banca.png" alt="Atividade Quebrando a Banca" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Atividade Quebrando a Banca</h3>
+                            <p>Lista de perguntas sobre o filme "Quebrando a Banca". Ver a probabilidade aplicada nas estratégias dos personagens deixou o conteúdo muito mais concreto do que só resolver exercícios.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H31 e H32</span></div>
+                            <a href="https://docs.google.com/document/d/1RNE2anvroHwUUt86jjc1l7rwE9uD1L3yKwIABPoPhG8/edit?usp=sharing" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="jogo.png" alt="Jogo Quebrando a Banca" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Jogo Quebrando a Banca</h3>
+                            <p>Jogo inspirado no filme "Quebrando a Banca". Montar as regras do jogo exigiu calcular as chances de cada jogada, o que colocou em prática o que aprendemos sobre probabilidade.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H30 e H31</span></div>
+                            <a href="https://canva.link/066b21qtx9gsyyg" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
                 </div>
-                <div class="descricao">
-                    <h2>Análise estatística de preferências esportivas</h2>
-                    <p>Apresentação mostrando uma análise estatística de preferências esportivas, com gráficos e tabelas. 
-                        <br>
-                        <br>
-                        Habilidades: H27, H28 e H29      
-                    </p>
-                    <a href="https://docs.google.com/presentation/d/1PDfT1MXg_EHs4ExyhXNozgV8R-3-uBPr3kxpgRS0Y-s/edit?usp=sharing" target="_blank" class="btn-link">Ver Atividade</a>
+            </section>
+            <section class="tri" id="tri-2">
+                <header class="tri__head reveal">
+                    <span class="tri__num">02</span>
+                    <h2>2º Trimestre</h2>
+                    <span class="tri__count">1 atividade</span>
+                </header>
+                <div class="activities">
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="estatistica.png" alt="Análise estatística de preferências esportivas" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Análise estatística de preferências esportivas</h3>
+                            <p>Apresentação mostrando uma análise estatística de preferências esportivas, com gráficos e tabelas. Transformar os dados em gráficos mostrou como a forma de apresentar uma informação muda a maneira como ela é entendida.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H27, H28 e H29</span></div>
+                            <a href="https://docs.google.com/presentation/d/1PDfT1MXg_EHs4ExyhXNozgV8R-3-uBPr3kxpgRS0Y-s/edit?usp=sharing" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
                 </div>
+            </section>
+            <section class="tri" id="tri-3">
+                <header class="tri__head reveal">
+                    <span class="tri__num">03</span>
+                    <h2>3º Trimestre</h2>
+                    <span class="tri__count">1 atividade</span>
+                </header>
+                <div class="activities">
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="ciclo.png" alt="Apresentação Projeto Ciclo Trigonométrico" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Apresentação Projeto Ciclo Trigonométrico</h3>
+                            <p>Apresentação sobre o material didático sobre ciclo trigonométrico que desenvolvemos, com explicações detalhadas sobre os conceitos e aplicações da trigonometria. Ter que explicar o conteúdo para outras pessoas foi o melhor jeito de aprender, porque me obrigou a entender de verdade o seno, o cosseno e a relação entre eles no ciclo.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H5 e H16</span></div>
+                            <a href="https://docs.google.com/presentation/d/1EMnQWkL7z8eHKUyXQt1GgUQRjHnw-b2xHLtF5qFCVBU/edit?usp=sharing" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <div>
+                <strong>Pedro Bairrão</strong>
+                Portfólio 3º ano · Técnico em Desenvolvimento de Sistemas · <span data-year></span>
             </div>
-    </section>
-    <section class="terceiroTri">
-        <h1>3º Trimestre</h1>
-    </section>
+            <a href="#" class="to-top">Voltar ao topo <span class="arrow" aria-hidden="true">↑</span></a>
+        </div>
+    </footer>
 </body>
 </html>

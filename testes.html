@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Sistemas · Portfólio Pedro Bairrão</title>
+    <meta name="description" content="Portfólio de Pedro Bairrão — Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio.">
+    <link rel="icon" href="logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <a href="index.html#inicio" class="brand">
+                <img src="logo.png" alt="logo">
+                <span>Pedro Bairrão</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+                <span></span><span></span>
+            </button>
+            <ul class="nav-links" id="menu">
+                <li><a href="index.html#inicio">Início</a></li>
+                <li><a href="index.html#sobreMim">Sobre Mim</a></li>
+                <li><a href="index.html#materias">Matérias</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="page-hero" id="inicio">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="container">
+            <ol class="breadcrumb">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="tecnico.html">Técnico</a></li>
+                <li><span aria-current="page">Teste de Sistemas</span></li>
+            </ol>
+            <p class="eyebrow">Técnico</p>
+            <h1 class="page-title">Teste de Sistemas</h1>
+            <nav class="tri-nav" aria-label="Trimestres">
+                <a href="#tri-1" class="is-empty">1º Trimestre <span class="count">0</span></a>
+                <a href="#tri-2" class="is-empty">2º Trimestre <span class="count">0</span></a>
+                <a href="#tri-3">3º Trimestre <span class="count">1</span></a>
+            </nav>
+        </div>
+    </section>
+
+    <main class="container">
+            <section class="tri" id="tri-1">
+                <header class="tri__head reveal">
+                    <span class="tri__num">01</span>
+                    <h2>1º Trimestre</h2>
+                    <span class="tri__count">0 atividades</span>
+                </header>
+                <p class="empty">Nenhuma atividade publicada neste trimestre.</p>
+            </section>
+            <section class="tri" id="tri-2">
+                <header class="tri__head reveal">
+                    <span class="tri__num">02</span>
+                    <h2>2º Trimestre</h2>
+                    <span class="tri__count">0 atividades</span>
+                </header>
+                <p class="empty">Nenhuma atividade publicada neste trimestre.</p>
+            </section>
+            <section class="tri" id="tri-3">
+                <header class="tri__head reveal">
+                    <span class="tri__num">03</span>
+                    <h2>3º Trimestre</h2>
+                    <span class="tri__count">1 atividade</span>
+                </header>
+                <div class="activities">
+                    <!-- ===== ATIVIDADE — preencha os campos abaixo ===== -->
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="hackaton.png" alt="Pitch Hackathon" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Pitch Hackathon</h3>
+                            <p>Participamos de um hackathon onde o objetivo principal era atrair patrocinadores para conteúdos de tecnologia e inovação de forma criativa. Desenvolver rápido e sob pressão mostrou como testar cada parte antes da apresentação evita surpresas na hora do pitch.</p>
+                            <a href="https://github.com/PedroBairrao/hackaton" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <div>
+                <strong>Pedro Bairrão</strong>
+                Portfólio 3º ano · Técnico em Desenvolvimento de Sistemas · <span data-year></span>
+            </div>
+            <a href="#" class="to-top">Voltar ao topo <span class="arrow" aria-hidden="true">↑</span></a>
+        </div>
+    </footer>
+</body>
+</html>

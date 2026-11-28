@@ -3,115 +3,152 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifólio</title>
-    <link rel="stylesheet" href="index.css">
-    <script src="main.js" defer></script>
+    <title>Linguagens · Portfólio Pedro Bairrão</title>
+    <meta name="description" content="Portfólio de Pedro Bairrão — Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio.">
+    <link rel="icon" href="logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Macondo+Swash+Caps&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="main.js" defer></script>
 </head>
 <body>
-    <header>
-        <div class="nav">
-        <ul class="paginas">
-            <img src="logo.png" alt="logo" id="logo">
-            <li><a href="#inicio">ínicio</a></li>
-            <li><a href="#sobreMim">Sobre Mim</a></li>
-            <li><a href="#materias">Matérias</a></li>
-        </ul>
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <a href="index.html#inicio" class="brand">
+                <img src="logo.png" alt="logo">
+                <span>Pedro Bairrão</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+                <span></span><span></span>
+            </button>
+            <ul class="nav-links" id="menu">
+                <li><a href="index.html#inicio">Início</a></li>
+                <li><a href="index.html#sobreMim">Sobre Mim</a></li>
+                <li><a href="index.html#materias">Matérias</a></li>
+            </ul>
         </div>
     </header>
-    <section id="inicio">
-    <div class="banner">
-        <h1 class="titulo">Linguagens</h1>
-    </div>
-    </section>
-    <section class="primeiroTri">
-        <h1>1º Trimestre</h1>
-        <div class="atividades">
-            <div class="atividade">
-                <div class="imgAtividade">
-                    <img src="romantismo.png" alt="romantismo">
-                </div>
-                <div class= "descricao">
-                    <h2>Jogo Romantismo</h2>
-                    <p>Jogo de perguntas e respostas sobre o romantismo
-                        <br>
-                        <br>
-                        Habilidades: H15
-                    </p>
-                    <a href="https://wordwall.net/pt/resource/108608948" target="_blank" class="btn-link">Ver Atividade</a>
-                    </div>
-            </div>
-            <div class="atividade">
-                <div class="imgAtividade">
-                    <img src="gh.png" alt="romantismo">
-                </div>
-                <div class= "descricao">
-                    <h2>A Paixão Segundo G.H.</h2>
-                    <p>Apresentação sobre a fisiologia por trás do livro "A Paixão Segundo G.H.". Foi um trabalho muito esclarecedor que
-                        me fez entender mais sobre o pensamento por trás do livro
-                        <br>
-                        <br>
-                        Habilidades: H4 e H22
-                    </p>
-                    <a href="https://canva.link/uwmnw020uqp1j7l" target="_blank" class="btn-link">Ver Atividade</a>
-                    </div>
-            </div>
+
+    <section class="page-hero" id="inicio">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="container">
+            <ol class="breadcrumb">
+                <li><a href="index.html">Início</a></li>
+                <li><span aria-current="page">Linguagens</span></li>
+            </ol>
+            <p class="eyebrow">Matéria</p>
+            <h1 class="page-title">Linguagens</h1>
+            <nav class="tri-nav" aria-label="Trimestres">
+                <a href="#tri-1">1º Trimestre <span class="count">2</span></a>
+                <a href="#tri-2">2º Trimestre <span class="count">3</span></a>
+                <a href="#tri-3">3º Trimestre <span class="count">2</span></a>
+            </nav>
         </div>
     </section>
-    <section class="segundoTri">
-        <h1>2º Trimestre</h1>
-        <div class="atividades">
-            <div class="atividade">
-                <div class="imgAtividade">
-                    <img src="red1000.png" alt="romantismo">
+
+    <main class="container">
+            <section class="tri" id="tri-1">
+                <header class="tri__head reveal">
+                    <span class="tri__num">01</span>
+                    <h2>1º Trimestre</h2>
+                    <span class="tri__count">2 atividades</span>
+                </header>
+                <div class="activities">
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="romantismo.png" alt="Jogo Romantismo" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Jogo Romantismo</h3>
+                            <p>Jogo de perguntas e respostas sobre o romantismo. Criar as perguntas exigiu dominar o conteúdo antes, o que acabou sendo uma ótima forma de revisar as características e os autores do movimento.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H15</span></div>
+                            <a href="https://wordwall.net/pt/resource/108608948" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="gh.png" alt="A Paixão Segundo G.H." loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>A Paixão Segundo G.H.</h3>
+                            <p>Apresentação sobre a filosofia por trás do livro "A Paixão Segundo G.H.". A leitura foi difícil, mas preparar a apresentação me ajudou a entender a crise de identidade da personagem e o estilo introspectivo de Clarice Lispector.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H4 e H22</span></div>
+                            <a href="https://canva.link/uwmnw020uqp1j7l" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
                 </div>
-                <div class= "descricao">
-                    <h2>Redação RED1000</h2>
-                    <p>Print da nota da redação
-                        <br>
-                        <br>
-                        Habilidades: H22
-                    </p>
-                    <a href="" target="_blank" class="btn-link">Ver Atividade</a>
-                    </div>
-            </div>
-            <div class="atividade">
-                <div class="imgAtividade">
-                    <img src="manifesto.png" alt="romantismo">
+            </section>
+            <section class="tri" id="tri-2">
+                <header class="tri__head reveal">
+                    <span class="tri__num">02</span>
+                    <h2>2º Trimestre</h2>
+                    <span class="tri__count">3 atividades</span>
+                </header>
+                <div class="activities">
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="red1000.png" alt="Redação RED1000" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Redação RED1000</h3>
+                            <p>Print da nota da redação. Ver a correção por competência me mostrou em quais pontos eu já ia bem e quais precisava melhorar nas próximas redações.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H22</span></div>
+                            <a href="" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="manifesto.png" alt="Vídeo Manifesto" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Vídeo Manifesto</h3>
+                            <p>Um manifesto em formato de vídeo, e transformar um texto argumentativo em vídeo me desafiou a pensar em imagem, ritmo e narração para passar a mensagem com força.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H3 e H24</span></div>
+                            <a href="https://www.canva.com/design/DAHKz9UhmqA/ikxHlmqU3lR7plWTldDWeA/edit" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="art.png" alt="Que tipo de arte você consome?" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Que tipo de arte você consome?</h3>
+                            <p>Texto sobre artista, música e filme favoritos escrito em inglês, o que tornou a prática do idioma mais natural, já que escrever sobre algo de que eu gosto facilitou ampliar o vocabulário.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H25</span></div>
+                            <a href="https://docs.google.com/document/d/1h5Cy_o44vHgzA5wjmfYWiGAREkyqpAij8yxGUJcaCiE/edit?usp=sharing" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
                 </div>
-                <div class= "descricao">
-                    <h2>Vídeo Manifesto</h2>
-                    <p>Um manifesto em formato de vídeo, foi uma boa atividade que ajudou a compreender os aspectos
-                        vistos em sala de aula.
-                        <br>
-                        <br>
-                        Habilidades: H3 e H24
-                    </p>
-                    <a href="https://www.canva.com/design/DAHKz9UhmqA/ikxHlmqU3lR7plWTldDWeA/edit" target="_blank" class="btn-link">Ver Atividade</a>
-                    </div>
-            </div>
-            <div class="atividade">
-                <div class="imgAtividade">
-                    <img src="art.png" alt="romantismo">
+            </section>
+            <section class="tri" id="tri-3">
+                <header class="tri__head reveal">
+                    <span class="tri__num">03</span>
+                    <h2>3º Trimestre</h2>
+                    <span class="tri__count">2 atividades</span>
+                </header>
+                <div class="activities">
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="secos-molhados.png" alt="Narrativa Secos e Molhados" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Narrativa Secos e Molhados</h3>
+                            <p>Site que apresenta uma narrativa fictícia usando referências ao álbum "Secos e Molhados". Criar a história e o site ao mesmo tempo juntou o que aprendi em linguagens com o técnico, e pesquisar o contexto do álbum me aproximou da cultura brasileira dos anos 70.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H15</span></div>
+                            <a href="https://dossie1973.netlify.app" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="red3.png" alt="Redação Plataforma Imaginie" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Redação Plataforma Imaginie</h3>
+                            <p>Nota da redação feita na plataforma Imaginie com o tema "Os desafios para o desenvolvimento da leitura crítica em uma sociedade marcada pelo consumo acelerado de informações". O resultado mostrou que eu ainda precisava treinar mais para o ENEM e os vestibulares, e a correção detalhada virou um guia do que estudar.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H22</span></div>
+                            <a href="" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
                 </div>
-                <div class= "descricao">
-                    <h2>Que tipo de arte você consome?</h2>
-                    <p>Texto sobre artista, música e filme favoritos escrito em inglês, foi uma atividade
-                        esclarecedora que ajudou a compreender mais sobre o assunto
-                        <br>
-                        <br>
-                        Habilidades: H25
-                    </p>
-                    <a href="https://docs.google.com/document/d/1h5Cy_o44vHgzA5wjmfYWiGAREkyqpAij8yxGUJcaCiE/edit?usp=sharing" target="_blank" class="btn-link">Ver Atividade</a>
-                    </div>
+            </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <div>
+                <strong>Pedro Bairrão</strong>
+                Portfólio 3º ano · Técnico em Desenvolvimento de Sistemas · <span data-year></span>
             </div>
+            <a href="#" class="to-top">Voltar ao topo <span class="arrow" aria-hidden="true">↑</span></a>
         </div>
-    </section>
-    <section class="terceiroTri">
-        <h1>3º Trimestre</h1>
-    </section>
+    </footer>
 </body>
 </html>

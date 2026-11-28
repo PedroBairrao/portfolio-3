@@ -3,75 +3,129 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifólio</title>
-    <link rel="stylesheet" href="index.css">
-    <script src="main.js" defer></script>
+    <title>Pedro Bairrão · Portfólio 3º ano</title>
+    <meta name="description" content="Portfólio de Pedro Bairrão — Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio.">
+    <link rel="icon" href="logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Macondo+Swash+Caps&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="main.js" defer></script>
 </head>
 <body>
-    <header>
-        <div class="nav">
-        <ul class="paginas">
-            <img src="logo.png" alt="logo" id="logo">
-            <li><a href="#inicio">ínicio</a></li>
-            <li><a href="#sobreMim">Sobre Mim</a></li>
-            <li><a href="#materias">Matérias</a></li>
-        </ul>
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <a href="index.html#inicio" class="brand">
+                <img src="logo.png" alt="logo">
+                <span>Pedro Bairrão</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+                <span></span><span></span>
+            </button>
+            <ul class="nav-links" id="menu">
+                <li><a href="index.html#inicio">Início</a></li>
+                <li><a href="index.html#sobreMim">Sobre Mim</a></li>
+                <li><a href="index.html#materias">Matérias</a></li>
+            </ul>
         </div>
     </header>
-    <section id="inicio">
-    <div class="banner">
-        <h1 class="titulo">Pedro Bairrão</h1>
-        <h2 class="subtitulo">Portifólio 3° ano</h2>
-    </div>
-    </section>
-    <section id="sobreMim">
-        <div class="flexSobreMim">
-        <div class="imgSobreMim">
-            <img src="sobre-mim.jpg" alt="Minha Foto">
-        </div>
-        <div class="sobreMim">
-        <h1>Sobre Mim</h1>
-        <p>Meu nome é Pedro Bairrão, tenho 17 anos e sou estudante do 3° ano de técnico em desenvolvimento de sistemas
-            integrado ao ensino médio. Sou apaixonado por tecnologia e programação.
-            Tenho experiência em desenvolvimento web. Estou sempre buscando aprender 
-            novas habilidades e me aprimorar na área de tecnologia.</p>
-        </div>
+
+    <section class="hero" id="inicio">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="container hero__content">
+            <p class="eyebrow">Portfólio 3º ano</p>
+            <h1 class="hero__title">Pedro<br><em>Bairrão</em></h1>
+            <p class="hero__lead">Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio.</p>
+            <div class="hero__actions">
+                <a href="#materias" class="btn btn--primary">Ver matérias <span aria-hidden="true">↓</span></a>
+                <a href="#sobreMim" class="btn btn--ghost">Sobre mim</a>
+            </div>
         </div>
     </section>
-    <section id="materias">
-        <div class="cards">
-        <div class="card">
-            <h2>Humanas</h2>
-            <img src="humanas.jpg" alt="Humanas">
-            <button class="btn-atividades" id="btn-humanas">Visualizar Atividades</button>
+
+    <main>
+        <section class="section" id="sobreMim">
+            <div class="container about">
+                <div class="about__photo reveal">
+                    <img src="sobre-mim.jpg" alt="Minha Foto">
+                </div>
+                <div class="about__text reveal">
+                    <p class="eyebrow">01 — Quem sou</p>
+                    <h2 class="section-title">Sobre <em>Mim</em></h2>
+                    <p>Meu nome é Pedro Bairrão, tenho 17 anos e sou estudante do 3° ano de técnico em desenvolvimento de sistemas integrado ao ensino médio. Sou apaixonado por tecnologia e programação. Tenho experiência em desenvolvimento web. Estou sempre buscando aprender novas habilidades e me aprimorar na área de tecnologia.</p>
+                    <dl class="facts">
+                        <div><dt>Idade</dt><dd>17 anos</dd></div>
+                        <div><dt>Série</dt><dd>3º ano</dd></div>
+                        <div><dt>Curso</dt><dd>Técnico em DS</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="materias" style="padding-top:0">
+            <div class="container">
+                <div class="section-head reveal">
+                    <div>
+                        <p class="eyebrow">02 — Atividades</p>
+                        <h2 class="section-title">Matérias</h2>
+                    </div>
+                    <p class="section-note">Atividades organizadas por área e por trimestre.</p>
+                </div>
+                <div class="subjects">
+                <a class="subject-card reveal" href="humanas.html">
+                    <div class="subject-card__media"><img src="humanas.jpg" alt="Humanas" loading="lazy"></div>
+                    <div class="subject-card__top"><span>01</span><span class="pill">9 atividades</span></div>
+                    <div class="subject-card__body">
+                        <h3>Humanas</h3>
+                        <span class="subject-card__cta">Visualizar atividades <span class="arrow" aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+                <a class="subject-card reveal" href="tecnico.html">
+                    <div class="subject-card__media"><img src="tecnico.jpg" alt="Técnico" loading="lazy"></div>
+                    <div class="subject-card__top"><span>02</span><span class="pill">7 disciplinas</span></div>
+                    <div class="subject-card__body">
+                        <h3>Técnico</h3>
+                        <span class="subject-card__cta">Visualizar atividades <span class="arrow" aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+                <a class="subject-card reveal" href="matematica.html">
+                    <div class="subject-card__media"><img src="matematica.jpg" alt="Matemática" loading="lazy"></div>
+                    <div class="subject-card__top"><span>03</span><span class="pill">4 atividades</span></div>
+                    <div class="subject-card__body">
+                        <h3>Matemática</h3>
+                        <span class="subject-card__cta">Visualizar atividades <span class="arrow" aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+                <a class="subject-card reveal" href="linguagens.html">
+                    <div class="subject-card__media"><img src="linguagens.jpg" alt="Linguagens" loading="lazy"></div>
+                    <div class="subject-card__top"><span>04</span><span class="pill">7 atividades</span></div>
+                    <div class="subject-card__body">
+                        <h3>Linguagens</h3>
+                        <span class="subject-card__cta">Visualizar atividades <span class="arrow" aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+                <a class="subject-card reveal" href="natureza.html">
+                    <div class="subject-card__media"><img src="natureza.jpg" alt="Natureza" loading="lazy"></div>
+                    <div class="subject-card__top"><span>05</span><span class="pill">6 atividades</span></div>
+                    <div class="subject-card__body">
+                        <h3>Natureza</h3>
+                        <span class="subject-card__cta">Visualizar atividades <span class="arrow" aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <div>
+                <strong>Pedro Bairrão</strong>
+                Portfólio 3º ano · Técnico em Desenvolvimento de Sistemas · <span data-year></span>
+            </div>
+            <a href="#" class="to-top">Voltar ao topo <span class="arrow" aria-hidden="true">↑</span></a>
         </div>
-         <div class="card">
-            <h2>Técnico</h2>
-            <img src="tecnico.jpg" alt="Técnico">
-            <button class="btn-atividades" id="btn-tecnico">Visualizar Atividades</button>
-        </div>
-         <div class="card">
-            <h2>Matemática</h2>
-            <img src="matematica.jpg" alt="Matemática">
-            <button class="btn-atividades" id="btn-matematica">Visualizar Atividades</button>
-        </div>
-        </div>
-        <div class="cards">
-         <div class="card">
-            <h2>Linguagens</h2>
-            <img src="linguagens.jpg" alt="Linguagens">
-            <button class="btn-atividades" id="btn-linguagens">Visualizar Atividades</button>
-        </div>
-         <div class="card">
-            <h2>Natureza</h2>
-            <img src="natureza.jpg" alt="Natureza">
-            <button class="btn-atividades" id="btn-natureza">Visualizar Atividades</button>
-        </div>
-        </div>
-    </section>
+    </footer>
 </body>
 </html>

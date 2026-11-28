@@ -3,126 +3,170 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifólio</title>
-    <link rel="stylesheet" href="index.css">
-    <script src="main.js" defer></script>
+    <title>Natureza · Portfólio Pedro Bairrão</title>
+    <meta name="description" content="Portfólio de Pedro Bairrão — Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio.">
+    <link rel="icon" href="logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Macondo+Swash+Caps&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="main.js" defer></script>
 </head>
 <body>
-    <header>
-        <div class="nav">
-        <ul class="paginas">
-            <img src="logo.png" alt="logo" id="logo">
-            <li><a href="#inicio">ínicio</a></li>
-            <li><a href="#sobreMim">Sobre Mim</a></li>
-            <li><a href="#materias">Matérias</a></li>
-        </ul>
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <a href="index.html#inicio" class="brand">
+                <img src="logo.png" alt="logo">
+                <span>Pedro Bairrão</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+                <span></span><span></span>
+            </button>
+            <ul class="nav-links" id="menu">
+                <li><a href="index.html#inicio">Início</a></li>
+                <li><a href="index.html#sobreMim">Sobre Mim</a></li>
+                <li><a href="index.html#materias">Matérias</a></li>
+            </ul>
         </div>
     </header>
-    <section id="inicio">
-    <div class="banner">
-        <h1 class="titulo">Natureza</h1>
-    </div>
-    </section>
-    <section class="primeiroTri">
-        <h1>1º Trimestre</h1>
-        <div class="atividades">
-            <div class="atividade">
-                <div class="imgAtividade">
-                    <img src="meme.png" alt="Atividade 1">
-                </div>
-                <div class="descricao">
-                    <h2>Meme Evolucionismo</h2>
-                    <p>Meme sobre o evolucionismo fazendo sátira sobre a aleatoriedade das mutações genéticas
-                        <br>
-                        <br>
-                        Habilidades: H15 e H18
-                    </p>
-                    <a href="https://canva.link/7uaxrwrgrnf83te" target="_blank" class="btn-link">Ver Atividade</a>
-                    </div>
-            </div>
-            <div class="atividade">
-                <div class="imgAtividade">
-                    <img src="pratica.png" alt="Atividade 1">
-                </div>
-                <div class="descricao">
-                    <h2>Relatório Prática Eletrecidade</h2>
-                    <p>Relatório atividade prática sobre eletrecidade por atrito
-                        <br>
-                        <br>
-                        Habilidades: H1, H7, H9, H11 e H12
-                    </p>
-                    <a href="" target="_blank" class="btn-link">Ver Atividade</a>
-                    </div>
-            </div>
-            <div class="atividade">
-                <div class="imgAtividade">
-                    <img src="energia.png" alt="Atividade 1">
-                </div>
-                <div class="descricao">
-                    <h2>Apresentação Dependência Energética</h2>
-                    <p>Apresentação sobre como os combustíveis fósseis afetam as guerras modernas
-                        <br>
-                        <br>
-                        Habilidades: H1, H9 e H11
-                    </p>
-                    <a href="https://canva.link/6y3a0x1jz1mbixe" target="_blank" class="btn-link">Ver Atividade</a>
-                    </div>
-            </div>
+
+    <section class="page-hero" id="inicio">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="container">
+            <ol class="breadcrumb">
+                <li><a href="index.html">Início</a></li>
+                <li><span aria-current="page">Natureza</span></li>
+            </ol>
+            <p class="eyebrow">Matéria</p>
+            <h1 class="page-title">Natureza</h1>
+            <nav class="tri-nav" aria-label="Trimestres">
+                <a href="#tri-1">1º Trimestre <span class="count">3</span></a>
+                <a href="#tri-2">2º Trimestre <span class="count">3</span></a>
+                <a href="#tri-3">3º Trimestre <span class="count">3</span></a>
+            </nav>
         </div>
     </section>
-    <section class="segundoTri">
-        <h1>2º Trimestre</h1>
-        <div class="atividade">
-                <div class="imgAtividade">
-                    <img src="mural.png" alt="Atividade 1">
+
+    <main class="container">
+            <section class="tri" id="tri-1">
+                <header class="tri__head reveal">
+                    <span class="tri__num">01</span>
+                    <h2>1º Trimestre</h2>
+                    <span class="tri__count">3 atividades</span>
+                </header>
+                <div class="activities">
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="meme.png" alt="Meme Evolucionismo" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Meme Evolucionismo</h3>
+                            <p>Meme sobre o evolucionismo fazendo sátira sobre a aleatoriedade das mutações genéticas. Usar o humor exigiu entender bem o conceito, já que a piada só funciona se a ideia de que as mutações não têm um objetivo estiver clara.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H15 e H18</span></div>
+                            <a href="https://canva.link/7uaxrwrgrnf83te" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="pratica.png" alt="Relatório Prática Eletricidade" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Relatório Prática Eletricidade</h3>
+                            <p>Relatório da atividade prática sobre eletricidade por atrito. Fazer o experimento e depois registrar tudo no relatório mostrou a importância de observar com cuidado e explicar os resultados com base na teoria.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H1, H7, H9, H11 e H12</span></div>
+                            <a href="" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="energia.png" alt="Apresentação Dependência Energética" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Apresentação Dependência Energética</h3>
+                            <p>Apresentação sobre como os combustíveis fósseis afetam as guerras modernas. O tema mostrou que a dependência de petróleo e gás vai muito além da economia e influencia diretamente conflitos e decisões políticas.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H1, H9 e H11</span></div>
+                            <a href="https://canva.link/6y3a0x1jz1mbixe" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
                 </div>
-                <div class="descricao">
-                    <h2>Mural Saúde Pública</h2>
-                    <p>Mural sobre Saúde Pública, foi uma boa atividade que ajudou a compreender os aspectos
-                        vistos em sala de aula.
-                        <br>
-                        <br>
-                        Habilidades: H11, H5, H18 e H23
-                    </p>
-                    <a href="" target="_blank" class="btn-link">Ver Atividade</a>
-                    </div>
-            </div>
-            <div class="atividade">
-                <div class="imgAtividade">
-                    <img src="cartilha.png" alt="Atividade 1">
+            </section>
+            <section class="tri" id="tri-2">
+                <header class="tri__head reveal">
+                    <span class="tri__num">02</span>
+                    <h2>2º Trimestre</h2>
+                    <span class="tri__count">3 atividades</span>
+                </header>
+                <div class="activities">
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="mural.png" alt="Mural Saúde Pública" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Mural Saúde Pública</h3>
+                            <p>Mural sobre Saúde Pública, e pensar em como passar informações de saúde de forma simples e visual me fez valorizar o papel da comunicação na prevenção.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H11, H5, H18 e H23</span></div>
+                            <a href="" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="cartilha.png" alt="Cartilha Eletricidade e o Corpo Humano" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Cartilha Eletricidade e o Corpo Humano</h3>
+                            <p>Cartilha sobre como a eletricidade afeta o corpo humano, e entender os riscos de um choque elétrico deixou claro por que certos cuidados com a eletricidade no dia a dia são tão importantes.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H3, H4, H12 e H23</span></div>
+                            <a href="https://docs.google.com/document/d/1PhYrgANJOkS-csYeihJQx5OtTq-R4RL9Xzhstn0vUlQ/edit?usp=sharing" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="estequiometria.png" alt="Seminário Estequiometria na indústria" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Seminário Estequiometria na indústria</h3>
+                            <p>Apresentação sobre como a estequiometria é usada na indústria, e ver os cálculos aplicados na produção, para evitar desperdício e controlar custos, deu sentido a um conteúdo que parecia só teórico.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H7, H9 e H10</span></div>
+                            <a href="https://canva.link/8aym3izo69fhtjv" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
                 </div>
-                <div class="descricao">
-                    <h2>Cartilha Eletrecidade e o Corpo Humano</h2>
-                    <p>Cartilha sobre como a eletrecidade afeta o corpo humano, foi uma atividade
-                        esclarecedora que ajudou a compreender mais sobre o assunto
-                        <br>
-                        <br>
-                        Habilidades: H3, H4, H12 e H23
-                    </p>
-                    <a href="https://docs.google.com/document/d/1PhYrgANJOkS-csYeihJQx5OtTq-R4RL9Xzhstn0vUlQ/edit?usp=sharing" target="_blank" class="btn-link">Ver Atividade</a>
-                    </div>
-            </div>
-            <div class="atividade">
-                <div class="imgAtividade">
-                    <img src="estequiometria.png" alt="Atividade 1">
+            </section>
+            <section class="tri" id="tri-3">
+                <header class="tri__head reveal">
+                    <span class="tri__num">03</span>
+                    <h2>3º Trimestre</h2>
+                    <span class="tri__count">3 atividades</span>
+                </header>
+                <div class="activities">
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="infoseca.png" alt="Nome da Atividade 1" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Infográfico Ciclos Biogeoquímicos</h3>
+                            <p>Fizemos uma atividade sobre os ciclos biogeoquímicos, explorando como os elementos químicos se movem através dos ecossistemas e os impactos ambientais e sociais que isso gera. Resumir os ciclos em um infográfico exigiu escolher só o essencial, e isso deixou mais clara a ligação entre a ação humana e o desequilíbrio desses ciclos.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H4, H11 e H24</span></div>
+                            <a href="https://canva.link/x5yhhxixau3d6ui" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="eletromag.png" alt="Nome da Atividade 2" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Infográfico Eletromagnetismo</h3>
+                            <p>Infográfico sobre o tema de eletromagnetismo explorando o funcionamento de um alto-falante. Descobrir que são um ímã e uma bobina que transformam sinal elétrico em som deixou o conteúdo muito mais fácil de visualizar.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H26, H27 e H28</span></div>
+                            <a href="https://canva.link/cee8vrlvkp3plkb" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    <article class="activity reveal">
+                        <div class="activity__media"><img src="essencial.png" alt="Nome da Atividade 3" loading="lazy"></div>
+                        <div class="activity__body">
+                            <h3>Site Óleos Essenciais</h3>
+                            <p>Site sobre nosso estudo e extração de óleo essencial de casca de laranja. Acompanhar a extração na prática e depois documentar tudo em um site uniu química e programação, e mostrou como um resíduo como a casca da laranja pode ter valor.</p>
+                            <div class="skills"><span class="skills__label">Habilidades</span><span class="skills__value">H12, H24 e H25</span></div>
+                            <a href="https://ebook-laranja.netlify.app" target="_blank" rel="noopener" class="btn-link">Ver Atividade <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
                 </div>
-                <div class="descricao">
-                    <h2>Seminário Estequiometria na indústria</h2>
-                    <p>Apresentação sobre como a estquiometria é usada na indústria, foi uma atividade interessante que me fez entender melhor a importancia da estquiometria nesse contexto
-                        <br>
-                        <br>
-                        Habilidades: H7, H9 e H10
-                    </p>
-                    <a href="https://canva.link/8aym3izo69fhtjv" target="_blank" class="btn-link">Ver Atividade</a>
-                    </div>
+            </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <div>
+                <strong>Pedro Bairrão</strong>
+                Portfólio 3º ano · Técnico em Desenvolvimento de Sistemas · <span data-year></span>
             </div>
-    </section>
-    <section class="terceiroTri">
-        <h1>3º Trimestre</h1>
-    </section>
+            <a href="#" class="to-top">Voltar ao topo <span class="arrow" aria-hidden="true">↑</span></a>
+        </div>
+    </footer>
 </body>
 </html>

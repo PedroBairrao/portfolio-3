@@ -3,60 +3,117 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifólio</title>
-    <link rel="stylesheet" href="index.css">
-    <script src="main.js" defer></script>
+    <title>Técnico · Portfólio Pedro Bairrão</title>
+    <meta name="description" content="Portfólio de Pedro Bairrão — Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio.">
+    <link rel="icon" href="logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Macondo+Swash+Caps&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="main.js" defer></script>
 </head>
 <body>
-    <header>
-        <div class="nav">
-        <ul class="paginas">
-            <img src="logo.png" alt="logo" id="logo">
-            <li><a href="#inicio">ínicio</a></li>
-            <li><a href="#sobreMim">Sobre Mim</a></li>
-            <li><a href="#materias">Matérias</a></li>
-        </ul>
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <a href="index.html#inicio" class="brand">
+                <img src="logo.png" alt="logo">
+                <span>Pedro Bairrão</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+                <span></span><span></span>
+            </button>
+            <ul class="nav-links" id="menu">
+                <li><a href="index.html#inicio">Início</a></li>
+                <li><a href="index.html#sobreMim">Sobre Mim</a></li>
+                <li><a href="index.html#materias">Matérias</a></li>
+            </ul>
         </div>
     </header>
-    <section id="inicio">
-    <div class="banner">
-        <h1 class="titulo">Técnico</h1>
-    </div>
-    </section>
-    <section id="materias">
-        <div class="cards">
-        <div class="card">
-            <h2>Modelagem de Sistemas</h2>
-            <img src="modelagem.jpg" alt="Modelagem de Sistemas">
-            <button class="btn-atividades" id="btn-modelagem">Visualizar Atividades</button>
-        </div>
-         <div class="card">
-            <h2>Internet das Coisas</h2>
-            <img src="iot.jpg" alt="Internet das Coisas">
-            <button class="btn-atividades" id="btn-iot">Visualizar Atividades</button>
-        </div>
-         <div class="card">
-            <h2>Banco de Dados</h2>
-            <img src="db.jpg" alt="Banco de Dados">
-            <button class="btn-atividades" id="btn-banco">Visualizar Atividades</button>
-        </div>
-        </div>
-        <div class="cards">
-         <div class="card">
-            <h2>Desenvolvimento de Sistemas</h2>
-            <img src="ads.png" alt="Desenvolvimento de Sistemas">
-            <button class="btn-atividades" id="btn-DesenvolvimentodeSistemas">Visualizar Atividades</button>
-        </div>
-         <div class="card">
-            <h2>Programação de Aplicativos</h2>
-            <img src="apps.png" alt="Programação de Aplicativos">
-            <button class="btn-atividades" id="btn-ProgramacaodeAplicativos">Visualizar Atividades</button>
-        </div>
+
+    <section class="page-hero" id="inicio">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="container">
+            <ol class="breadcrumb">
+                <li><a href="index.html">Início</a></li>
+                <li><span aria-current="page">Técnico</span></li>
+            </ol>
+            <p class="eyebrow">Matéria</p>
+            <h1 class="page-title">Técnico</h1>
         </div>
     </section>
+
+    <main class="container">
+        <section class="section" id="materias" style="padding-top:clamp(24px,4vw,40px)">
+            <div class="subjects subjects--even">
+                <a class="subject-card reveal" href="modelagem.html">
+                    <div class="subject-card__media"><img src="modelagem.jpg" alt="Modelagem de Sistemas" loading="lazy"></div>
+                    <div class="subject-card__top"><span>01</span><span class="pill">1 atividade</span></div>
+                    <div class="subject-card__body">
+                        <h3>Modelagem de Sistemas</h3>
+                        <span class="subject-card__cta">Visualizar atividades <span class="arrow" aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+                <a class="subject-card reveal" href="iot.html">
+                    <div class="subject-card__media"><img src="iot.jpg" alt="Internet das Coisas" loading="lazy"></div>
+                    <div class="subject-card__top"><span>02</span><span class="pill">4 atividades</span></div>
+                    <div class="subject-card__body">
+                        <h3>Internet das Coisas</h3>
+                        <span class="subject-card__cta">Visualizar atividades <span class="arrow" aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+                <a class="subject-card reveal" href="banco.html">
+                    <div class="subject-card__media"><img src="db.jpg" alt="Banco de Dados" loading="lazy"></div>
+                    <div class="subject-card__top"><span>03</span><span class="pill">1 atividade</span></div>
+                    <div class="subject-card__body">
+                        <h3>Banco de Dados</h3>
+                        <span class="subject-card__cta">Visualizar atividades <span class="arrow" aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+                <a class="subject-card reveal" href="ads.html">
+                    <div class="subject-card__media"><img src="ads.png" alt="Desenvolvimento de Sistemas" loading="lazy"></div>
+                    <div class="subject-card__top"><span>04</span><span class="pill">2 atividades</span></div>
+                    <div class="subject-card__body">
+                        <h3>Desenvolvimento de Sistemas</h3>
+                        <span class="subject-card__cta">Visualizar atividades <span class="arrow" aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+                <a class="subject-card reveal" href="apps.html">
+                    <div class="subject-card__media"><img src="apps.png" alt="Programação de Aplicativos" loading="lazy"></div>
+                    <div class="subject-card__top"><span>05</span><span class="pill">2 atividades</span></div>
+                    <div class="subject-card__body">
+                        <h3>Programação de Aplicativos</h3>
+                        <span class="subject-card__cta">Visualizar atividades <span class="arrow" aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+                <a class="subject-card reveal" href="testes.html">
+                    <div class="subject-card__media"><img src="testes.jpg" alt="Teste de Sistemas" loading="lazy"></div>
+                    <div class="subject-card__top"><span>06</span><span class="pill">1 atividade</span></div>
+                    <div class="subject-card__body">
+                        <h3>Teste de Sistemas</h3>
+                        <span class="subject-card__cta">Visualizar atividades <span class="arrow" aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+                <a class="subject-card reveal" href="implantacao.html">
+                    <div class="subject-card__media"><img src="implantacao.jpg" alt="Implantação de Sistemas" loading="lazy"></div>
+                    <div class="subject-card__top"><span>07</span><span class="pill">1 atividade</span></div>
+                    <div class="subject-card__body">
+                        <h3>Implantação de Sistemas</h3>
+                        <span class="subject-card__cta">Visualizar atividades <span class="arrow" aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <div>
+                <strong>Pedro Bairrão</strong>
+                Portfólio 3º ano · Técnico em Desenvolvimento de Sistemas · <span data-year></span>
+            </div>
+            <a href="#" class="to-top">Voltar ao topo <span class="arrow" aria-hidden="true">↑</span></a>
+        </div>
+    </footer>
 </body>
 </html>
