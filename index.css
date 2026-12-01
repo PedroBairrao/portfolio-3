@@ -765,3 +765,26 @@ section[id]{ scroll-margin-top:calc(var(--header-h) + 16px); }
     .past{ grid-template-columns:1fr; }
     .past-card{ padding:22px; gap:18px; }
 }
+
+/* ---------- Atividades para apresentar à banca ---------- */
+
+.activity--banca .activity__media{ position:relative; }
+.banca-tag{
+    position:absolute;
+    top:10px;
+    left:10px;
+    z-index:1;
+    display:inline-block;
+    padding:3px 8px;
+    border-radius:999px;
+    background:rgba(16,14,15,.6);
+    -webkit-backdrop-filter:blur(4px);
+    backdrop-filter:blur(4px);
+    border:1px solid rgba(255,255,255,.1);
+    color:var(--muted);
+    font-family:var(--font-mono);
+    font-size:.64rem;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+}
+.banca-tag::first-letter{ color:var(--accent); }
